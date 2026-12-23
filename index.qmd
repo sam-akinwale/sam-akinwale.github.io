@@ -8,7 +8,7 @@ title: "Samantha Akinwale"
 
 ::: {.home-biography}
 
-Hello! I'm Samantha Akinwale (née O'Sullivan), a DPhil candidate in Theoretical Physics at the University of Oxford, where I am a [Rhodes Scholar](https://www.rhodeshouse.ox.ac.uk/scholar-network/rhodes-scholar-bios/rhodes-scholars-class-of-2022/samantha-osullivan/) and a member of the Louis Group.
+Hello! I'm Samantha Akinwale (née O'Sullivan), a PhD candidate in Theoretical Physics at the University of Oxford, where I am a [Rhodes Scholar](https://www.rhodeshouse.ox.ac.uk/scholar-network/rhodes-scholar-bios/rhodes-scholars-class-of-2022/samantha-osullivan/) and a member of the Louis Group.
 
 My [doctoral research](https://www.physics.ox.ac.uk/our-people/osullivans) uses algorithmic information theory and computational modelling to understand the evolution of biological complexity. Beyond physics, I am interested in AI governance and science and technology policy, particularly how scientific and technical expertise can inform the governance of emerging technologies.
 
