@@ -1,0 +1,33 @@
+---
+title: "Writing"
+---
+
+::: {.interior-page}
+
+I am interested in the relationship between science, technology, policy, and society. My writing and policy research have explored questions of equity, accessibility, education, and institutional change.
+
+I am currently exploring questions in artificial intelligence governance and science and technology policy.
+
+## Selected writing
+
+**[What to America Is Juneteenth?](https://harvardpolitics.com/what-to-america-is-juneteenth/)**
+
+*Harvard Political Review | June 2020*
+
+---
+
+**[School Dress Codes Are Disproportionately Enforced Against Black Girls](https://www.teenvogue.com/story/dress-codes-racist-black-girls-report-samantha-osullivan)**
+
+*Teen Vogue | April 2018*
+
+---
+
+## Policy research
+
+**[Dress Coded: Black Girls, Bodies, and Bias in D.C. Schools](https://nwlc.org/resource/dresscoded/)**
+
+*National Women's Law Center | April 2018*
+
+Co-authored a policy report examining disparities in the enforcement of school dress codes across Washington, DC, and contributed to policy recommendations addressing discriminatory practices.
+
+:::

@@ -1,0 +1,49 @@
+---
+title: "Research"
+---
+
+::: {.interior-page}
+
+My research spans theoretical physics, computational modelling, and complex systems. I am interested in how mathematical and computational approaches can help us understand complex phenomena.
+
+## Evolution of biological complexity
+
+*University of Oxford | Louis Group*
+
+My doctoral research investigates the evolution of biological systems through the lens of algorithmic information theory. I use computational modelling and large-scale simulations to explore how principles of complexity can help explain and predict evolutionary patterns.
+
+## Quantum materials and light–matter interactions
+
+My previous research in condensed matter physics has explored the properties of quantum materials through both experimental and computational approaches.
+
+At the Flatiron Institute's Center for Computational Quantum Physics, I used quantum electrodynamical density functional theory to investigate insulating materials with strong photon–phonon coupling.
+
+At Harvard University's Center for Nanoscale Systems, I investigated the structure of the FeSe/SrTiO3 interface using electron microscopy and spectroscopy.
+
+## Plasma physics
+
+At Princeton Plasma Physics Laboratory, I investigated tokamak edge physics using experimental data from the DIII-D fusion reactor.
+
+## Scientific publications
+
+*My earlier publications appear under my maiden name, Samantha O'Sullivan.*
+
+**[Bounding phenotype transition probabilities via conditional complexity](https://doi.org/10.1098/rsif.2024.0916)**
+
+K. Dingle, P. Hagolani, R. Zimm, M. Umar, **S. O'Sullivan**, and A. Louis.
+
+*Journal of the Royal Society Interface*, 22(231), 20240916 (2025).
+
+[Read paper](https://doi.org/10.1098/rsif.2024.0916)
+
+---
+
+**Imaging Se diffusion across the FeSe/SrTiO3 interface**
+
+**S. O'Sullivan** et al.
+
+*[Physical Review B](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.105.165407)*, 105, 165407 (2022).
+
+[Read paper](https://doi.org/10.1103/PhysRevB.105.165407)
+
+:::

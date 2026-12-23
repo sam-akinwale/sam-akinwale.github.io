@@ -1,0 +1,44 @@
+---
+title: "Outreach"
+---
+
+::: {.interior-page}
+
+I am passionate about making science more accessible and creating opportunities for people from diverse backgrounds to engage with scientific research and education.
+
+## [Gullah Science](https://www.youtube.com/watch?v=5mnLeSMrifw)
+
+*Founder*
+
+[Gullah Science](https://www.youtube.com/watch?v=5mnLeSMrifw) explores culturally and linguistically inclusive approaches to science education.
+
+As part of my undergraduate research at Harvard, I developed a physics lesson in Gullah and examined the role of language in shaping access to scientific knowledge.
+
+My undergraduate thesis, *Gullah Physics: Challenging English Language Hegemony in Science*, won first place in the [Harvard College Three-Minute Thesis Competition](https://www.youtube.com/watch?v=aZuI-g7OIZU).
+
+## Teaching and mentorship
+
+At the University of Oxford, I have taught undergraduate physics through tutorials, laboratory teaching, and summer school programmes.
+
+Through [EMPower Oxford](https://www.physics.ox.ac.uk/news/empower-oxford-opens-opportunities), I mentor students of Black heritage and encourage engagement with physics education and research.
+
+I have also been selected to serve as a teaching assistant for Oxford's Vice-Chancellor's Colloquium on AI in 2027, facilitating interdisciplinary discussions on artificial intelligence and its scientific, ethical, and societal implications.
+
+## Public engagement
+
+My previous outreach experience includes serving on the [student council](https://nsbp.org/general/custom.asp?page=student-council) of the National Society of Black Physicists and working as an Explainer at the [Smithsonian National Air and Space Museum](https://airandspace.si.edu/stories/editorial/space-stars-and-success-meet-samantha-osullivan).
+
+
+## Leadership and advocacy
+
+At Harvard, I founded and served as president of the [Generational African American Students Association](https://www.thecrimson.com/article/2020/10/15/gaasa-scrut/), a student organization dedicated to community building and advocacy related to the legacy of slavery.
+
+## Selected speaking engagements
+
+- **[61st Goddard Memorial Dinner](https://www.youtube.com/watch?v=85ZGEmdNntc)** — Keynote address, 2018.
+- **National Society of Black Physicists** — [Invited seminar](https://www.youtube.com/watch?v=OIPy1SayOSY), 2021.
+- **[Harvard College Three-Minute Thesis Competition](https://www.youtube.com/watch?v=aZuI-g7OIZU)** — Gullah Physics, 2022.
+- **[Simons Foundation Summer Colloquium](https://www.youtube.com/watch?v=aAB46MPnngc&t=2s)** — Light–Matter Coupling in Insulators from First Principles, 2022.
+- **Barcelona Modelling Biology Across Scales Colloquium** — Simplicity Bias in Phenotype Transitions of Vertebrate Teeth, 2024.
+
+:::

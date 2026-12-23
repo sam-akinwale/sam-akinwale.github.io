@@ -1,0 +1,39 @@
+project:
+  type: website
+
+website:
+  title: "Samantha Akinwale"
+  site-url: https://samakinwale.com
+  search: false
+
+  navbar:
+    background: "#F8F6F0"
+    foreground: "#292925"
+    right:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: writing.qmd
+        text: Writing
+      - href: outreach.qmd
+        text: Outreach
+      - href: cv.qmd
+        text: Background
+      - icon: linkedin
+        href: https://linkedin.com/in/samantha-osullivan
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/sam-akinwale
+        aria-label: GitHub
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    link-external-newwindow: true
+    page-layout: full
+
+execute:
+  freeze: auto

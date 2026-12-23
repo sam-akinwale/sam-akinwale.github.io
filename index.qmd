@@ -1,0 +1,19 @@
+---
+title: "Samantha Akinwale"
+---
+
+::: {.hero-banner}
+![](images/portrait.jpg){fig-alt="Portrait of Samantha Akinwale"}
+:::
+
+::: {.home-biography}
+
+Hello! I'm Samantha Akinwale (née O'Sullivan), a DPhil candidate in Theoretical Physics at the University of Oxford, where I am a [Rhodes Scholar](https://www.rhodeshouse.ox.ac.uk/scholar-network/rhodes-scholar-bios/rhodes-scholars-class-of-2022/samantha-osullivan/) and a member of the Louis Group.
+
+My [doctoral research](https://www.physics.ox.ac.uk/our-people/osullivans) uses algorithmic information theory and computational modelling to understand the evolution of biological complexity. Beyond physics, I am interested in AI governance and science and technology policy, particularly how scientific and technical expertise can inform the governance of emerging technologies.
+
+Before coming to Oxford, I studied Physics and African American Studies at Harvard University. My previous research spans [quantum materials](https://doi.org/10.1103/PhysRevB.105.165407), [light–matter interactions](https://www.youtube.com/watch?v=aAB46MPnngc&t=2s), and [plasma physics](research.qmd#plasma-physics).
+
+I am also passionate about making science more accessible. I founded Gullah Science to explore culturally and linguistically inclusive approaches to science education, and my broader work includes policy research, public-facing writing, teaching, and mentorship.
+
+:::

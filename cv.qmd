@@ -1,0 +1,32 @@
+---
+title: "Academic Background"
+---
+
+::: {.interior-page}
+
+
+## Education
+
+**University of Oxford**
+
+DPhil in Theoretical Physics, expected 2027
+
+**Harvard University**
+
+B.A. in Physics and African American Studies, 2022
+
+## Selected honours and fellowships
+
+- [Rhodes Scholar](https://www.rhodeshouse.ox.ac.uk/scholar-network/rhodes-scholar-bios/rhodes-scholars-class-of-2022/samantha-osullivan/), 2022
+- [Harvey Fellow](https://www.28twelvefoundation.org/about), 2025
+- [Herschel Smith Research Fellow](https://lifesciences.fas.harvard.edu/undergraduate-fellowships), 2020
+- [Presidential Scholar](https://www2.ed.gov/programs/psp/index.html), 2018
+- [Milken Scholar](https://www.milkenscholars.org/our-program/), 2018
+- [Jackie Robinson Foundation Scholar](https://jackierobinson.org/scholarship/), 2018
+
+
+- [GE Lloyd Trotter Award](https://m.facebook.com/jrf42/photos/a.10153195297313080/10158000980233080/?type=3&source=54), 2020
+- [PRISE Research Fellow](https://lifesciences.fas.harvard.edu/undergraduate-fellowships), 2020
+- [Girl Scouts Gold Award](https://www.credly.com/badges/fb8ffa8a-b396-40e7-8177-ede1b7a827bf/linked_in_profile), 2018
+
+:::
